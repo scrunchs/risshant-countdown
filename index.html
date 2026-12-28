@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: black;
+            color: white;
+            font-family: "Comic Sans"
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: clamp(25px, 5vw, 55px);
+            font-weight: normal;
+        }
+
+        #timer {
+            font-size: clamp(35px, 8vw, 100px);
+            margin-top: 40px;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>risshant countdown</h1>
+        <div id="timer">Loading...</div>
+    </div>
+
+    <script>
+        // December 29, 2026 at 8:35 PM Eastern Time
+        const target = new Date("2026-12-29T20:35:00-05:00").getTime();
+
+        function update() {
+            const now = Date.now();
+            const difference = target - now;
+
+            if (difference <= 0) {
+                document.getElementById("timer").textContent =
+                    "00d 00h 00m 00s";
+                return;
+            }
+
+            const days = Math.floor(difference / 86400000);
+            const hours = Math.floor((difference % 86400000) / 3600000);
+            const minutes = Math.floor((difference % 3600000) / 60000);
+            const seconds = Math.floor((difference % 60000) / 1000);
+
+            document.getElementById("timer").textContent =
+                `${days}d ${String(hours).padStart(2,"0")}h ${String(minutes).padStart(2,"0")}m ${String(seconds).padStart(2,"0")}s`;
+        }
+
+        update();
+        setInterval(update, 1000);
+    </script>
+
+</body>
+</html>
+
