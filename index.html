@@ -47,27 +47,27 @@
         // December 29, 2026 8:35 PM Eastern Time
         // const target = new Date("2026-12-29T23:30:00-05:00").getTime();
        <h1>risshant countdown is cancelled for the current moment</h1>
-        function update() {
-            const now = Date.now();
-            const difference = target - now;
+     //   function update() {
+     //       const now = Date.now();
+     //       const difference = target - now;
 
-            if (difference <= 0) {
-                document.getElementById("timer").textContent =
-                    "00d 00h 00m 00s";
-                return;
-            }
+//            if (difference <= 0) {
+  //              document.getElementById("timer").textContent =
+    //                "00d 00h 00m 00s";
+      //          return;
+        //    }
 
-            const days = Math.floor(difference / 86400000);
-            const hours = Math.floor((difference % 86400000) / 3600000);
-            const minutes = Math.floor((difference % 3600000) / 60000);
-            const seconds = Math.floor((difference % 60000) / 1000);
+          //  const days = Math.floor(difference / 86400000);
+            //const hours = Math.floor((difference % 86400000) / 3600000);
+            //const minutes = Math.floor((difference % 3600000) / 60000);
+            //const seconds = Math.floor((difference % 60000) / 1000);
 
-            document.getElementById("timer").textContent =
-                `${days}d ${String(hours).padStart(2,"0")}h ${String(minutes).padStart(2,"0")}m ${String(seconds).padStart(2,"0")}s`;
-        }
+//            document.getElementById("timer").textContent =
+  //              `${days}d ${String(hours).padStart(2,"0")}h ${String(minutes).padStart(2,"0")}m ${String(seconds).padStart(2,"0")}s`;
+    //    }
 
-        update();
-        setInterval(update, 1000);
+      //  update();
+        //setInterval(update, 1000);
     </script>
 
 </body>
