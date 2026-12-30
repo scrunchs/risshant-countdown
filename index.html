@@ -40,24 +40,24 @@
 
     <div class="container">
         <h1>risshant countdown</h1>
-        <div id="timer">risshant countdown is cancelled temp</div>
+        <div id="timer">loading</div>
     </div>
 
     <script>
-        // December 29, 2026 8:35 PM Eastern Time
-        // const target = new Date("2026-12-29T23:30:00-05:00").getTime();
+        
+         const target = new Date("2026-12-29T23:23:00-05:00").getTime();
        
-     //   function update() {
-     //       const now = Date.now();
-     //       const difference = target - now;
+       function update() {
+           const now = Date.now();
+           const difference = target - now;
 
-//            if (difference <= 0) {
-  //              document.getElementById("timer").textContent =
-    //                "00d 00h 00m 00s";
-      //          return;
-        //    }
+           if (difference <= 0) {
+                document.getElementById("timer").textContent =
+                    "00d 00h 00m 00s";
+                return;
+            }
 
-          //  const days = Math.floor(difference / 86400000);
+            const days = Math.floor(difference / 86400000);
             //const hours = Math.floor((difference % 86400000) / 3600000);
             //const minutes = Math.floor((difference % 3600000) / 60000);
             //const seconds = Math.floor((difference % 60000) / 1000);
